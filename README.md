@@ -127,12 +127,13 @@ Open the local URL displayed in your terminal, usually:
 `http://localhost:5173`
 
 ## Application Screenshots
-![alt text](<login page.png>)
-![alt text](Dashboard.png)
-![alt text](<Monitor History.png>)
-![alt text](Monitors.png)
-![alt text](Activities.png)
-![alt text](settings.png)
+<img width="945" height="511" alt="login page" src="https://github.com/user-attachments/assets/0b677128-0f20-484e-8699-f3c786418421" />
+<img width="937" height="442" alt="Dashboard" src="https://github.com/user-attachments/assets/313ee10f-0463-444f-b6fd-4130605ba47b" />
+<img width="947" height="436" alt="Monitor History" src="https://github.com/user-attachments/assets/59614b5c-364b-475b-affe-d2f5dfb4369b" />
+<img width="953" height="451" alt="Monitors" src="https://github.com/user-attachments/assets/af8c12be-93df-420c-a30b-48608dfe15af" />
+<img width="941" height="441" alt="Activities" src="https://github.com/user-attachments/assets/e279823f-119a-40b0-8783-e3bdfa386319" />
+<img width="933" height="439" alt="settings" src="https://github.com/user-attachments/assets/dd48cced-d137-49a8-84e5-8df34a85cc90" />
+
 
 ## Code0 AI Development Experience
 
@@ -140,7 +141,8 @@ The Code0 VS Code extension was used during development to review code, investig
 
 ### Activity 1: Backend Code Review
 
-![alt text](<Activity 1.png>)
+<img width="572" height="176" alt="Activity 1" src="https://github.com/user-attachments/assets/9c6291eb-6cdc-458f-90e1-b31a1327c8d4" />
+
 **Objective:** Review the backend application for code duplication, potential bugs, missing validations, and error-handling issues.
 
 **How Code0 Helped:** Code0 analyzed the Express routes, controllers, authentication middleware, MongoDB models, configuration, and monitoring services.
@@ -161,7 +163,8 @@ The Code0 VS Code extension was used during development to review code, investig
 
 ### Activity 2: React Frontend Code Review
 
-![alt text](<Activity 2.png>)
+<img width="584" height="191" alt="Activity 2" src="https://github.com/user-attachments/assets/a84f9a68-a2f9-49b6-9fa9-458a4693d52c" />
+
 **Objective:** Review the PingPulse React frontend to identify potential bugs, duplicate code, API integration issues, missing validations, and UI improvements.
 
 **How Code0 Helped:**
@@ -188,7 +191,8 @@ The review provided a better understanding of frontend code organization, API in
 
 ### Activity 3: Firebase Authentication and API Security Review
 
-![alt text](<Activity 3.png>)
+<img width="580" height="305" alt="Activity 3" src="https://github.com/user-attachments/assets/c3a8264e-a14e-4e5a-a738-915d96689abb" />
+
 **Objective:** Review the authentication and security implementation of PingPulse, including Firebase configuration, backend token verification, protected routes, API requests, and sensitive credentials.
 
 **How Code0 Helped:**
@@ -213,7 +217,8 @@ The review improved my understanding of Firebase authentication, token verificat
 **Code Changes:** No files were modified during this review activity.
 
 ### Activity 4: Monitoring Service and Scheduler Reliability Review
-![alt text](<Activity 4.png>)
+<img width="572" height="232" alt="Activity 4" src="https://github.com/user-attachments/assets/e2f116db-fad6-47c8-aa6f-b3d365c42a6f" />
+
 **Objective:** Review the reliability of PingPulse's website monitoring functionality, including website availability checks, scheduler execution, error handling, MongoDB storage, and scalability.
 
 **How Code0 Helped:**
